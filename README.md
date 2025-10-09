@@ -79,6 +79,9 @@ smart-invoice-classifier/
 
 https://github.com/user-attachments/assets/4ea2d5c9-89eb-49d6-a338-84749829e085
 
+##  Commit History
+<img width="1685" height="701" alt="image" src="https://github.com/user-attachments/assets/b97b177f-4f6f-440a-b8f0-97eaa2ff677a" />
 
-
+## Note
+- The project configuration (e.g., port number, MongoDB URL, etc.) is hardcoded instead of using an .env file to allow the recruiter to run the code directly without additional setup.
 
