@@ -62,7 +62,7 @@ smart-invoice-classifier/
 - `POST /upload` - Upload invoice PDFs
   ![WhatsApp Image 2025-10-09 at 20 49 53_d4608ce1](https://github.com/user-attachments/assets/50cfc430-4a9e-4e32-89de-ab9a415a270f)
 
-- `GET /classified` -
+- `GET /classified` - Display invoices from database
   ![WhatsApp Image 2025-10-09 at 20 49 15_7951dc53](https://github.com/user-attachments/assets/1672b979-d02a-4e13-ad68-3a717ba3f0c4)
  
 
@@ -70,69 +70,9 @@ smart-invoice-classifier/
 - MongoDB integration for storing invoice data
 - Secure storage of extracted text and classifications
 - Efficient querying and retrieval operations
+  <img width="805" height="451" alt="image" src="https://github.com/user-attachments/assets/b3bbd5d6-99ce-4b69-8405-f211d6aad466" />
 
-### 5. **Utilities** (`src/utils/__init__.py`)
-- Helper functions for file handling
-- Data validation and sanitization
-- Configuration management
 
 ---
 
-## 🚀 Getting Started
 
-### Prerequisites
-- Python 3.8+
-- MongoDB
-- Tesseract OCR
-- Required Python packages (see `requirements.txt`)
-
-### Installation
-```bash
-# Clone the repository
-git clone <repository-url>
-cd smart-invoice-classifier
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Set up MongoDB
-# Install Tesseract OCR
-```
-
-### Usage
-```bash
-# Start the application
-python main.py
-
-# The API will be available at http://localhost:5000
-```
-
----
-
-## 📊 API Endpoints
-
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| POST | `/api/upload` | Upload invoice PDF for classification |
-| GET | `/api/invoices` | Get all classified invoices |
-| GET | `/api/invoices/{id}` | Get specific invoice by ID |
-| GET | `/api/categories` | Get available classification categories |
-
----
-
-## 🛡️ Security Features
-
-- Temporary file storage with automatic cleanup
-- Input validation and sanitization
-- Secure database connections
-- Sensitive data masking in logs and responses
-
----
-
-## 📈 Future Enhancements
-
-- Deep learning models for improved accuracy
-- Support for more file formats (images, DOCX)
-- Real-time classification dashboard
-- Integration with accounting software
-- Advanced NLP for entity extraction (dates, amounts, vendors)
