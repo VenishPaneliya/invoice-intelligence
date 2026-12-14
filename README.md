@@ -1,4 +1,4 @@
-# 🧠 Smart Invoice Classifier (Python + Machine Learning)
+# 🧠 Invoice Intelligence: Smart Invoice Classifier (Python + Machine Learning)
 
 A machine learning–based system that automatically **extracts text from invoices**, processes it using NLP, and **classifies invoices into categories** such as Rent, Utilities, Supplies, etc.  
 It provides a REST API for uploading invoices and retrieving classified results, and securely stores all data in a database for analysis.
@@ -20,7 +20,7 @@ This project demonstrates how to build an end-to-end **invoice classification sy
 ## 📂 Project Structure
 
 ```
-smart-invoice-classifier/
+invoice-intelligence/
 │
 ├── data/
 │   ├── dummy_invoices/          # Generated sample invoices
